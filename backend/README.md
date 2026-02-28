@@ -13,7 +13,7 @@ Install all dependencies
 
           -pip install -r requirements.txt
 
-Create .env file inside backend folder
+Create .env file inside backend folder and place your api key as mentioned
 
           -DATABASE_URL=postgresql://postgres:password@localhost:5432/loganalyzer
           -OPENROUTER_API_KEY=your_openrouter_api_key
