@@ -1,10 +1,12 @@
-[00:00:01.371] Server  LOG     ✓ Ready in 964ms
-[00:00:02.111] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:04.438] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:01:24.324] Server  LOG     ✓ Compiled in 330ms
-[00:01:30.232] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:02:11.369] Server  LOG     ✓ Compiled in 50ms
-[00:02:19.119] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:04:22.231] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:07:44.503] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:18:01.235] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:03.612] Server  LOG     ✓ Ready in 2.8s
+[00:07:01.710] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:07:05.090] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:02.070] Browser ERROR   unhandledRejection: AxiosError: Network Error
+[00:32:02.289] Browser ERROR   unhandledRejection: AxiosError: Network Error
+[00:32:04.407] Browser ERROR   unhandledRejection: AxiosError: Network Error
+[00:32:05.886] Browser ERROR   unhandledRejection: AxiosError: Network Error
+[00:32:24.825] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:27.408] Browser ERROR   unhandledRejection: AxiosError: Network Error
+[00:32:39.387] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:32:41.954] Browser ERROR   unhandledRejection: AxiosError: Network Error
+[00:33:20.557] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
