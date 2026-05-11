@@ -30,4 +30,4 @@ The goal is to enable efficient identification of abnormal patterns and assist i
 
 ## 🧠 System Design
 
-The system follows a centralized pipeline architecture:
+The system follows a centralized pipeline architecture and covers ML algorithms.
