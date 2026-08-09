@@ -20,7 +20,7 @@ The goal is to enable efficient identification of abnormal patterns and assist i
   - K-Means (clustering) (Fallback)
   - Random Forest (classification)
 - Hybrid detection approach combining:
-  - Machine learning models
+  - Machine learning models (Hugging Face Model)
   - Rule-based filtering
 - Automated severity classification and impact analysis
 - End-to-end pipeline from ingestion → analysis → visualization
