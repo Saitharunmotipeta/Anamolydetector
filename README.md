@@ -12,7 +12,7 @@ The goal is to enable efficient identification of abnormal patterns and assist i
 
 ---
 
-## ⚙️ Key Features
+## ⚙️ Key Features (Implemented)
 
 - Processes ~8000 log records per run with batch ingestion (~1500 logs per batch)
 - Supports multiple anomaly detection techniques:
